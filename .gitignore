@@ -1,0 +1,25 @@
+# Machine-specific paths
+paths.md
+jupyter_setup.md
+
+# Ignore folder contents but preserve directory structure
+data/*
+!data/.gitkeep
+models/*
+!models/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# Python & virtual environment
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.env
+
+# Notebooks & IDEs
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
