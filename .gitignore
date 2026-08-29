@@ -2,13 +2,6 @@
 paths.md
 jupyter_setup.md
 
-# Ignore folder contents but preserve directory structure
-data/*
-!data/.gitkeep
-models/*
-!models/.gitkeep
-outputs/*
-!outputs/.gitkeep
 
 # Python & virtual environment
 __pycache__/
